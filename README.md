@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/telemetria-m.svg">
-  <img src="assets/telemetria.svg" width="100%" alt="Telemetria: 1.404 contribuições em 12 meses; 130 dias ativos; 207 recorde, em 20 de out; 4 dias seguidos, agora.">
+  <img src="assets/telemetria.svg" width="100%" alt="Telemetria: 1.412 contribuições em 12 meses; 130 dias ativos; 207 recorde, em 20 de out; 4 dias seguidos, agora.">
 </picture>
 
 <picture>
