@@ -1,0 +1,99 @@
+{
+  "usuario": "Lbraggioo",
+  "nome": [
+    "Luca",
+    "Braggio"
+  ],
+  "chapeu": "Brasília, DF",
+  "frase": "Aprendendo e empreendendo, aplicando Inteligência sob medida.",
+  "papeis": [
+    "Cofundador da Ethos",
+    "Tecnologia no Parque dos Leilões",
+    "Ciência da Computação no UniCEUB"
+  ],
+  "projetos": [
+    {
+      "nome": "James",
+      "texto": "Meu assistente pessoal na palma da minha mão, com voz, autonomia, WhatsApp e interface própria!",
+      "stack": "Python",
+      "repos": [
+        "7bdc02d7d0dc"
+      ]
+    },
+    {
+      "nome": "Evo Club",
+      "texto": "Aplicativo do clube de tênis, nas lojas, e painel da secretaria.",
+      "stack": "Ethos · React Native",
+      "repos": [
+        "3e7fe99e4b1f",
+        "810b7fc9700a"
+      ]
+    },
+    {
+      "nome": "Espaço Z",
+      "texto": "IA no lançamento de um filme: transformou o público em barro.",
+      "stack": "Ethos · IA generativa",
+      "repos": [
+        "2b1bc1caffe1"
+      ]
+    },
+    {
+      "nome": "BOSS Detail",
+      "texto": "Gestão de duas unidades, com comissões automáticas.",
+      "stack": "Ethos · TypeScript",
+      "repos": [
+        "32046cde3ab6"
+      ]
+    },
+    {
+      "nome": "Parque dos Leilões",
+      "texto": "Pedidos que chegam por e-mail entram sozinhos no sistema.",
+      "stack": "Ethos · TypeScript",
+      "repos": [
+        "043044147d2c",
+        "ee935291bb6e"
+      ]
+    },
+    {
+      "nome": "Voga",
+      "texto": "Aplicativo do cliente, com publicação nas lojas.",
+      "stack": "Ethos · Aplicativo",
+      "repos": [
+        "0d50c2f73aea"
+      ]
+    }
+  ],
+  "ferramentas": [
+    "React",
+    "Next.js",
+    "Flask",
+    "PostgreSQL",
+    "Supabase",
+    "Docker",
+    "n8n",
+    "Vercel"
+  ],
+  "links": [
+    {
+      "id": "linkedin",
+      "rotulo": "LinkedIn",
+      "url": "https://www.linkedin.com/in/lbraggio/"
+    },
+    {
+      "id": "ethos",
+      "rotulo": "Ethos",
+      "url": "https://somosethos.com.br"
+    },
+    {
+      "id": "instagram",
+      "rotulo": "Instagram",
+      "url": "https://www.instagram.com/lbraggio"
+    },
+    {
+      "id": "email",
+      "rotulo": "E-mail",
+      "url": "mailto:luca@braggio.com.br"
+    }
+  ],
+  "organizacao": "ethos-ia"
+}

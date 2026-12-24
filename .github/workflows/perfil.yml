@@ -1,0 +1,26 @@
+name: Atualizar perfil
+on:
+  schedule:
+    - cron: "23 9 * * *"   # 06h23 em Brasília
+  workflow_dispatch:
+  push:
+    paths: [perfil.json, gerar.py]
+permissions:
+  contents: write
+concurrency: perfil
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          TOKEN: ${{ secrets.PERFIL_TOKEN }}   # conta pessoal, só leitura de metadados
+          TOKEN_ORG: ${{ secrets.PERFIL_TOKEN_ETHOS }}   # opcional, organização da Ethos
+        run: |
+          if [ -z "$TOKEN" ]; then echo "::warning::Falta o segredo PERFIL_TOKEN; o perfil fica como está."; exit 0; fi
+          python3 gerar.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git diff --cached --quiet || (git commit -m "Atualiza o perfil" && git push)
