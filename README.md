@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/telemetria-m.svg">
-  <img src="assets/telemetria.svg" width="100%" alt="Telemetria: 1.388 contribuições em 12 meses; 129 dias ativos; 207 recorde, em 20 de out; 4 dias seguidos, agora.">
+  <img src="assets/telemetria.svg" width="100%" alt="Telemetria: 1.404 contribuições em 12 meses; 130 dias ativos; 207 recorde, em 20 de out; 4 dias seguidos, agora.">
 </picture>
 
 <picture>
@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/pneus-m.svg">
-  <img src="assets/pneus.svg" width="100%" alt="Repositórios por linguagem principal: TypeScript 9, Python 5, JavaScript 3, Astro 2, Java 1. Ferramentas: React, Next.js, Flask, PostgreSQL, Supabase, Docker, n8n, Vercel.">
+  <img src="assets/pneus.svg" width="100%" alt="Repositórios por linguagem principal: TypeScript 10, Python 6, JavaScript 4, Astro 3, Java 1. Ferramentas: React, Next.js, Flask, PostgreSQL, Supabase, Docker, n8n, Vercel.">
 </picture>
 
 <p align="center">
