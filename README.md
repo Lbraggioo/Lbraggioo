@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="assets/telemetria-m.svg">
-  <img src="assets/telemetria.svg" width="100%" alt="Telemetria: 1.412 contribuições em 12 meses; 130 dias ativos; 207 recorde, em 20 de out; 4 dias seguidos, agora.">
+  <img src="assets/telemetria.svg" width="100%" alt="Telemetria: 1.415 contribuições em 12 meses; 131 dias ativos; 207 recorde, em 20 de out; 5 dias seguidos, agora.">
 </picture>
 
 <picture>
@@ -26,4 +26,4 @@
   <a href="mailto:luca@braggio.com.br"><img src="assets/link-email.svg" width="23%" alt="E-mail"></a>
 </p>
 
-<p align="center"><sub>Desenhado em Python e atualizado todo dia pelo GitHub Actions. Última volta: 24/12/2026.</sub></p>
+<p align="center"><sub>Desenhado em Python e atualizado todo dia pelo GitHub Actions. Última volta: 25/12/2026.</sub></p>
