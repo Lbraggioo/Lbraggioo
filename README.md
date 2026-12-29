@@ -26,4 +26,4 @@
   <a href="mailto:luca@braggio.com.br"><img src="assets/link-email.svg" width="23%" alt="E-mail"></a>
 </p>
 
-<p align="center"><sub>Desenhado em Python e atualizado todo dia pelo GitHub Actions. Última volta: 28/12/2026.</sub></p>
+<p align="center"><sub>Desenhado em Python e atualizado todo dia pelo GitHub Actions. Última volta: 29/12/2026.</sub></p>
